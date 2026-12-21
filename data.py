@@ -1,6 +1,6 @@
-"""Time-Series Forecasting Directory — curated registry.
+"""Time-Series Forecasting Directory: curated registry.
 
-A catalog of **time-series forecasting** libraries and models — classical &
+A catalog of **time-series forecasting** libraries and models: classical &
 statistical methods, deep-learning frameworks, and the new wave of pretrained
 time-series foundation models.
 
@@ -41,7 +41,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public time-series forecasting libraries/models (links).
+# Registry: curated, public time-series forecasting libraries/models (links).
 # Licenses verified to best effort; uncertain ones omitted.
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
@@ -66,6 +66,14 @@ TOOLS: list[Tool] = [
          "https://github.com/alkaline-ml/pmdarima", True, "MIT",
          note="Auto-ARIMA and classical modeling (statsmodels-based).",
          tags=("auto-arima", "statsmodels")),
+    Tool("weightfuse", "Amarel-Taylor-Scott", Category.classical_ml,
+         "https://github.com/Amarel-Taylor-Scott/weightfuse", True, "MIT",
+         note="Fuses recency and residual-stability sample weights for time-ordered forecasting, gated against uniform, single-signal, and permutation-null baselines.",
+         tags=("sample-weighting", "recency", "stability", "time-ordered")),
+    Tool("driftweight", "Amarel-Taylor-Scott", Category.classical_ml,
+         "https://github.com/Amarel-Taylor-Scott/driftweight", True, "MIT",
+         note="Recency sample weighting for non-stationary regime drift, calibrated on training folds and validated on held-out chronological splits.",
+         tags=("regime-drift", "recency", "sample-weighting", "non-stationary")),
 
     # --- Deep learning ---
     Tool("NeuralForecast", "Nixtla", Category.deep_learning,

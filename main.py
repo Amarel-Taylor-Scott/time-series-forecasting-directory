@@ -1,4 +1,4 @@
-"""Time-Series Forecasting Directory — CLI."""
+"""Time-Series Forecasting Directory: CLI."""
 
 from __future__ import annotations
 

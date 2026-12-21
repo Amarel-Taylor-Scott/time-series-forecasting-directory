@@ -1,11 +1,11 @@
 # Contributing
 
 This is a curated directory of public **time-series forecasting** libraries &
-models. Listings are pointers to upstream repos — no third-party code is vendored.
+models. Listings are pointers to upstream repos: no third-party code is vendored.
 
 ## Add or update an entry
 
-1. Edit [`data.py`](data.py) — add a `Tool(...)` with the correct category, the
+1. Edit [`data.py`](data.py): add a `Tool(...)` with the correct category, the
    `open_source` flag, the EXACT license, a short note, and the GitHub link. Omit
    anything you can't verify.
 2. Run `python main.py generate` to refresh `README.md`.
